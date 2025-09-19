@@ -12,6 +12,12 @@
   --font-mono: var(--font-geist-mono);
 }
 
+@components {
+  .card {
+    @apply text-amber-300;
+  }
+}
+
 @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
